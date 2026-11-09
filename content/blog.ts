@@ -1449,6 +1449,75 @@ BH Drywall Metro Detroit repairs and finishes drywall and plaster across Wayne, 
 If you are planning a repair in an older home, call us at (313) 236-4558 or send the [contact form](/quote/) with photos of the wall or ceiling and the year the house was built. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
 `,
   },
+  {
+    slug: "attached-garage-drywall-fire-separation-michigan",
+    title: "What Drywall Do You Need Between an Attached Garage and the House in Michigan?",
+    metaTitle: "Garage-to-House Drywall Rules in Michigan",
+    excerpt:
+      "The wall and ceiling between an attached garage and the house are a fire separation, not just a finish. Here is what the code Michigan builds on asks for, where garage jobs usually go wrong, and what to check before you finish a garage this winter.",
+    category: "Safety",
+    readMinutes: 6,
+    // Local noon on purpose, same as the other posts: a bare date prints a day early.
+    date: "2026-11-09T12:00:00-04:00",
+    heroImage: "/blog/hire-drywall-contractor-michigan-checklist-hero.png",
+    heroAlt: "Homeowner reviewing a drywall job scope with a contractor in a Metro Detroit home",
+    secondaryImage: "/blog/hire-drywall-contractor-michigan-checklist-secondary.png",
+    secondaryAlt: "Drywall crew with tools and floor protection at a Michigan job site",
+    body: `
+The wall between an attached garage and the house needs at least 1/2-inch gypsum board on the garage side. If there is a bedroom or any other living space above the garage, the garage ceiling needs 5/8-inch Type X board, the fire-resistant kind. Those are the minimums in the model residential code that Michigan's residential code is based on, and the point is simple: if a car, a gas can or a space heater catches fire in the garage, the drywall buys the family time to get out before the fire reaches the house.
+
+Two things put this question in front of Metro Detroit homeowners right now. Winter is when people insulate and finish their garages, and search suggestions for how to drywall a garage started showing up in the last two weeks. And on October 7 a garage fire on Joy Road in Westland spread into the home, according to ClickOnDetroit. A garage separation that is complete and sealed is exactly what is meant to slow that down.
+
+## What the code asks for
+
+The details depend on how the garage is built. Under the model code Michigan builds on:
+
+- **Wall between the garage and the house:** at least 1/2-inch gypsum board on the garage side, from the floor to the underside of the roof deck or the ceiling above.
+- **Garage ceiling with no living space above:** at least 1/2-inch gypsum board on the garage side where the attic connects to the house.
+- **Garage ceiling with a bedroom, bonus room or any living space above:** at least 5/8-inch Type X gypsum board.
+- **Walls and beams holding up that floor above:** at least 1/2-inch gypsum board, so the floor does not fall into the garage before the ceiling has done its job.
+- **Detached garage within 3 feet of the house:** at least 1/2-inch gypsum board on the inside of the walls that face the house.
+
+Your city's building department has the final word on what applies to your house and whether the work needs a permit. In Detroit that is BSEED; in the suburbs it is the building department at city hall. Ask before the board goes up, not after an inspector asks you to open a wall.
+
+## Where garage jobs usually go wrong
+
+The board itself is rarely the problem. The holes in it are.
+
+- **Attic access in the garage ceiling.** A plain plywood hatch or an unrated pull-down ladder leaves an open path into the attic over the house. The hatch has to give the same protection as the ceiling around it.
+- **New outlets, lights and openers.** Every box cut into the separation wall or ceiling is a gap. Use boxes that fit tightly and seal around them.
+- **Pipes, wires and vents passing through.** Gaps around anything that passes through the wall or ceiling need to be filled with an approved fire-stopping material, not spray foam from the hardware store.
+- **Ducts.** Ductwork in the garage that passes into the house needs to be steel, and there should be no supply or return opening into the garage itself. Carbon monoxide from a running car has to stay in the garage.
+- **The door into the house.** It should be a solid wood or solid-core door, a steel door, or a door rated for fire. A hollow-core interior door does not belong there, even if the drywall around it is perfect.
+- **Seams and fasteners.** Most inspectors expect the joints taped and the board fastened the way the manufacturer says. Untaped joints on a separation wall are an easy failure.
+- **Old garages.** In many older Detroit, Dearborn and Royal Oak homes, the attached garage was added later, and the house-side wall may be old paneling, plaster or bare studs. That is worth checking before you insulate and close it up.
+
+## Finishing a garage in winter
+
+Most garage drywall work in Metro Detroit happens in the cold months, when people want a usable space. Plan for the conditions:
+
+- **Heat the garage before taping.** Joint compound needs the room above about 50 degrees before, during and after it is applied. Our guide to [drywall in cold weather](/blog/drywall-in-cold-weather-michigan/) covers the temperatures and what to do with mud that froze.
+- **Think about moisture.** Snow and road salt come in on the cars all winter. Moisture-resistant board on the lower part of the walls is worth considering.
+- **Insulation goes in first.** Once the separation wall or ceiling is closed, it is closed. Check the insulation and any wiring before the board goes up.
+
+## What drives the cost
+
+We do not price garage drywall from a description, because a few things change the job a lot:
+
+- **Wall only, or wall and ceiling,** and whether there is living space above that calls for 5/8-inch Type X board.
+- **Ceiling height and access,** and how much of the old surface has to come off first.
+- **Penetrations,** such as attic hatches, ducts, pipes and new electrical boxes that have to be sealed.
+- **The finish,** from fire-taped only to a smooth, painted wall.
+
+Call (313) 236-4558 for a price on your job.
+
+## Garage drywall in Metro Detroit
+
+BH Drywall Metro Detroit hangs and finishes [residential drywall](/services/residential-drywall/), including garage-to-house separation walls and ceilings, across Wayne, Oakland and Macomb counties, from Detroit and Dearborn to Westland, Livonia, Southfield, Royal Oak, Troy and Warren.
+
+If you are planning to finish a garage this winter, call us at (313) 236-4558 or send the [contact form](/quote/) with photos of the garage and whether there is a room above it. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
 ];
 
 export function findPost(slug: string): BlogPost | undefined {
