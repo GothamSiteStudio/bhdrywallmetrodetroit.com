@@ -18,7 +18,7 @@ const MATOMO_SNIPPET = `
   _paq.push(['trackPageView']);
   _paq.push(['enableLinkTracking']);
   (function() {
-    var u="https://matomo.alphalockandsafe.com/matomo/";
+    var u="https://matomo.gothamsitestudio.com/matomo/";
     _paq.push(['setTrackerUrl', u+'matomo.php']);
     _paq.push(['setSiteId', '23']);
     var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
@@ -112,7 +112,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <p>
             <img
               referrerPolicy="no-referrer-when-downgrade"
-              src="https://matomo.alphalockandsafe.com/matomo/matomo.php?idsite=23&rec=1"
+              src="https://matomo.gothamsitestudio.com/matomo/matomo.php?idsite=23&rec=1"
               style={{ border: 0 }}
               alt=""
             />
