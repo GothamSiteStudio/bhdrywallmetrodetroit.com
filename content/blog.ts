@@ -19,6 +19,82 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "can-drywall-hold-a-tv-without-a-stud",
+    title: "Can Drywall Hold a TV Without a Stud? What Metro Detroit Walls Can Take",
+    metaTitle: "Can Drywall Hold a TV Without a Stud? | Detroit",
+    excerpt:
+      "Plain drywall is a poor place to hang a TV on anchors alone. Here is why, how the walls in Metro Detroit homes differ, from plaster in Detroit and Dearborn to steel studs in newer condos, and what to do if a mount has already pulled out.",
+    category: "Residential",
+    readMinutes: 6,
+    // Local noon on purpose, same as the other posts: a bare date prints a day early.
+    date: "2026-11-12T12:00:00-04:00",
+    heroImage: "/blog/drywall-hole-repair-vs-large-patch-hero.png",
+    heroAlt: "Drywall patch being finished with compound on a Metro Detroit living room wall",
+    secondaryImage: "/blog/drywall-hole-repair-vs-large-patch-secondary.png",
+    secondaryAlt: "Drywall repair taped off and skimmed with compound, with a putty knife and a bucket of compound on a drop cloth",
+    body: `
+Not safely, for most TVs. Drywall is pressed gypsum between two sheets of paper, and on its own it crumbles around a screw long before it gives up the full weight a mount puts on it. A small, light screen on a flat mount, held by the heavy-duty anchors the mount maker names, can hang between studs. A large TV, and any mount with an arm that swings out, belongs on the framing behind the drywall: a stud, or wood blocking added between two studs.
+
+This is the week the question comes up. Black Friday is November 27, one of the biggest TV-buying weekends of the year, and in the last two weeks Google started suggesting searches like "how to drywall anchor" that were not there in late October. Most of the walls those new TVs go on in Metro Detroit were not built with a TV in mind.
+
+## Why drywall alone is a weak anchor
+
+A wall mount does not just hang straight down. The weight of the screen sits a few inches out from the wall, so the top screws are being pulled outward the whole time. That pull is what drywall handles worst.
+
+- **Plastic expansion anchors** grip only the thin gypsum around them. They are made for pictures and small shelves, not a TV.
+- **Toggle and strap anchors** spread the load over a wider area behind the board and do much better, but they still rely on 1/2 inch of gypsum. Treat the number on the package as a best case on new, dry board, not a promise for every wall.
+- **Arms make it worse.** A full-motion mount pulled out to the side puts far more leverage on the top fasteners than a flat mount does. That is the setup that most often tears out of a wall.
+- **Old or damp board is weaker.** Drywall that has ever been wet, near a bathroom or under a window that leaks, loses strength and can let go suddenly.
+
+The safe rule: follow the mount maker's instructions and weight limits, and if the instructions say studs, use studs.
+
+## What is behind your wall depends on when the house was built
+
+Metro Detroit has a wide mix of housing, and the wall you are drilling into changes the answer.
+
+- **Pre-war homes in Detroit, Dearborn, Grosse Pointe and Highland Park** often have plaster on wood lath, not drywall. Plaster is harder and heavier, a stud finder reads it poorly, and it can crack or let go of the lath when a large anchor expands behind it. Find the stud, or have blocking added. Our guide to [plaster repair vs drywall](/blog/plaster-repair-vs-drywall-metro-detroit/) explains how to tell which one you have.
+- **Post-war ranches and colonials in Warren, Livonia, Royal Oak and Southfield** usually have drywall on wood studs, typically 16 inches apart. A stud finder or a small test hole finds them, and a mount screwed into two studs is the setup most mounts are designed for.
+- **Newer condos, lofts and apartments, especially in Downtown, Midtown and Corktown,** often have light-gauge steel studs. Wood lag screws do not hold in steel. The mount needs fasteners made for metal studs, or wood blocking installed inside the wall.
+- **Finished basements** are often drywall on furring strips or a thin stud wall in front of concrete. There may be very little behind the board to hold anything heavy.
+
+## The fix when the studs are in the wrong place
+
+The TV almost never lines up with the studs where you want it. Above a fireplace, centered on a wall, or in a corner, there may be no stud at all. The lasting answer is to build support into the wall:
+
+- **Open the wall** at the mounting height, between the studs on either side.
+- **Add wood blocking** fastened to the studs, or to the framing made for steel studs, across the area where the mount will go. While the wall is open, this is also the time to run a power and cable box behind the screen if an electrician is wiring one.
+- **Close it with new drywall**, tape and finish, and match the wall's texture so the patch does not show around the edge of the TV.
+
+Done this way, the mount screws go into solid wood wherever you want the screen, and the wall looks untouched when the TV comes down later.
+
+## If a mount has already pulled out
+
+A TV mount that tore out of drywall leaves a ragged hole, a cracked area around it, and often broken anchors stuck inside. Before you hang anything again:
+
+- **Take the weight off.** Do not try to re-hang the TV on the same spot with bigger anchors. The board around the hole is already broken.
+- **Check how far the damage goes.** Press around the hole. If the board feels soft or crumbly a few inches out, the patch has to be larger than the hole.
+- **Cut back to solid board** and patch with a new piece of drywall, set on backing, then tape, finish and texture to match. Our guide to [hole repair vs a large patch](/blog/drywall-hole-repair-vs-large-patch/) shows the difference.
+- **Add blocking while it is open** if you still want the TV there, so the second attempt goes into wood.
+
+## What drives the cost
+
+We do not price this work from a description, because a few things change the job a lot:
+
+- **Drywall or plaster,** and wood or steel studs.
+- **How large the opening is,** whether it is a pulled-out anchor hole or a wider section for blocking.
+- **The finish and texture** that has to be matched, and whether the wall needs paint afterward.
+- **Location,** such as above a fireplace or on a stairwell wall that needs extra access.
+
+Call (313) 236-4558 for a price on your job.
+
+## Drywall repair in Metro Detroit
+
+BH Drywall Metro Detroit handles [drywall repair](/services/drywall-repair/), from pulled-out mounts and anchor holes to opening a wall for blocking and closing it with a matched finish, across Wayne, Oakland and Macomb counties, from Detroit and Dearborn to Livonia, Southfield, Royal Oak, Troy and Warren. We do the wall itself; the TV and any wiring stay with you or your installer and electrician.
+
+If a new TV is going up this season, call us at (313) 236-4558 or send the [contact form](/quote/) with a photo of the wall and where you want the screen. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
+  {
     slug: "basement-drywall-finishing-metro-detroit",
     title: "Basement Drywall Finishing in Metro Detroit: Moisture, Code, and a Clean Finish",
     metaTitle: "Basement Drywall Finishing Metro Detroit Guide",
