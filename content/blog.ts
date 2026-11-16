@@ -19,6 +19,71 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "cracked-drywall-corner-bead-repair-metro-detroit",
+    title: "Why Is My Drywall Corner Cracking? Corner Bead Repair in Metro Detroit Homes",
+    metaTitle: "Cracked Drywall Corner Bead Repair | Metro Detroit",
+    excerpt:
+      "A crack running down an outside wall corner usually means the metal or paper-faced corner bead under the compound has come loose, been dented, or is moving with the house as the heat comes on. Here is how to tell which, when a skim of compound is enough, and when the bead has to be replaced.",
+    category: "Residential",
+    readMinutes: 6,
+    // Local noon on purpose, same as the other posts: a bare date prints a day early.
+    date: "2026-11-16T12:00:00-04:00",
+    heroImage: "/blog/level-5-smooth-walls-michigan-homes-hero.png",
+    heroAlt: "Smooth finished drywall walls in a Metro Detroit home after a repair",
+    secondaryImage: "/blog/level-5-smooth-walls-michigan-homes-secondary.png",
+    secondaryAlt: "Drywall finisher applying joint compound with a wide knife in a Metro Detroit house",
+    body: `
+A crack that runs straight down an outside corner of a wall is almost always about the corner bead, the metal or paper-faced strip that forms the sharp edge under the joint compound. Either the bead has come loose from the framing, it was dented and the compound over it broke, or the house is moving and the corner is where it shows. If the bead is still tight and straight, the crack can be scraped out and refinished. If the bead flexes, is bent or is rusting, that section has to be cut out and replaced, or the crack comes back.
+
+This is the time of year it shows up. After an unusually mild fall, real cold reached Metro Detroit in the first week of November, and furnaces across Wayne, Oakland and Macomb counties are running for the season. Dry heated air shrinks wood framing a little, and the weak spots in a wall open up first. Thanksgiving is also close, which means tables carried around corners, furniture moved for guests, and the dents that come with it.
+
+## How to tell what is wrong with the corner
+
+Look closely and press on the corner with your thumb before deciding anything.
+
+- **A hairline crack along one edge, bead feels solid.** The compound has separated from the bead or the board beside it. This is usually seasonal movement over a bead that was fastened a little light, and it is the easiest repair.
+- **The corner moves or clicks when you press it.** The bead is loose from the framing. More compound on top will crack again within weeks. It needs to be fastened back down, or replaced.
+- **A dent, a flattened edge or a chipped corner.** Impact damage from furniture, a vacuum, a stroller or a dog. A shallow dent in a metal bead can be filled; a bent or kinked bead cannot.
+- **Rust stains or bubbling at the bottom of the corner.** Moisture has reached a metal bead, often in a basement, a bathroom or next to an exterior door. The water source has to be found before any repair will last.
+- **Cracks on several corners in the same room.** Look above them. A pattern like that can point to framing movement or a settling issue, not just one damaged corner.
+
+## Why corners crack in Metro Detroit houses
+
+- **Heating season.** Indoor humidity drops hard once the furnace runs every day. Wood studs dry and shrink slightly, and a corner bead that is held by a few nails rather than screws is often the first thing to let go.
+- **Older homes.** Many pre-war homes in Detroit, Dearborn, Ferndale and Grosse Pointe have plaster corners with an original metal bead that has been painted for decades. When that bead rusts or pulls away, the plaster around it cracks in long lines. See our guide to [plaster repair vs drywall](/blog/plaster-repair-vs-drywall-metro-detroit/) if you are not sure which you have.
+- **Busy corners.** Hallway corners, stair openings and the corner beside a kitchen doorway take most of the bumps in a house. In post-war ranches and colonials in Warren, Livonia, Royal Oak and Southfield, those are usually the corners we are called to.
+- **Finished basements.** Basement walls built in front of concrete see more temperature and moisture swing than the rest of the house, so their corners crack and rust more often.
+
+## How a cracked corner bead is repaired
+
+The right repair depends on what you found above.
+
+- **Bead tight, crack only in the compound.** Scrape out the loose material, fasten the edge of the bead with a few drywall screws if it is anywhere near loose, then fill, feather and sand in two or three thin coats.
+- **Bead loose or bent along a short stretch.** Cut out the damaged section, fit a new piece of bead, and fasten it with screws into the framing, kept straight and plumb so it lines up with the rest of the corner.
+- **Long or repeated failures.** Replace the bead on the whole corner, often with a paper-faced bead set in compound, which tends to hold up better to bumps and seasonal movement than a nailed metal bead.
+- **Finish and texture.** The new corner is feathered out onto both walls and the wall texture is matched, so the repair does not show as a stripe beside the corner. Then it is primed and ready for paint.
+
+If rust or bubbling was the problem, the leak or moisture source is fixed first, and any soft drywall behind the bead is cut out and replaced.
+
+## What drives the cost
+
+We do not price corner repairs from a description, because a few things change the job:
+
+- **How long the damaged section is,** and whether the bead can be refastened or has to be replaced.
+- **Drywall or plaster,** and whether the board behind the bead is damaged.
+- **The texture and finish** on the walls beside the corner, and whether the room needs paint afterward.
+- **How many corners** are cracking, and whether a moisture source has to be dealt with first.
+
+Call (313) 236-4558 for a price on your job.
+
+## Drywall corner repair in Metro Detroit
+
+BH Drywall Metro Detroit handles [drywall repair](/services/drywall-repair/), from cracked and dented corner bead to the [texture matching](/services/texture-matching/) that makes the repair disappear, across Wayne, Oakland and Macomb counties, from Detroit and Dearborn to Livonia, Southfield, Royal Oak, Troy and Warren.
+
+If a corner in your home is cracking or dented, call us at (313) 236-4558 or send the [contact form](/quote/) with a photo of the corner. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
+  {
     slug: "can-drywall-hold-a-tv-without-a-stud",
     title: "Can Drywall Hold a TV Without a Stud? What Metro Detroit Walls Can Take",
     metaTitle: "Can Drywall Hold a TV Without a Stud? | Detroit",
