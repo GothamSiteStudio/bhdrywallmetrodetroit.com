@@ -19,6 +19,84 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "condensation-on-walls-in-winter-drywall-michigan",
+    title: "Why Are My Walls Wet in Winter? Condensation and Drywall in Metro Detroit Homes",
+    metaTitle: "Why Are My Walls Wet in Winter? | Metro Detroit",
+    excerpt:
+      "Walls that feel damp or show water beads on cold days are usually condensation: warm, humid indoor air meeting a cold outside wall. Here is how to tell it from a leak, what it does to drywall over a Michigan winter, and when the board has to be cut out and replaced.",
+    category: "Residential",
+    readMinutes: 6,
+    // Local noon on purpose, same as the other posts: a bare date prints a day early.
+    date: "2026-11-23T12:00:00-04:00",
+    heroImage: "/blog/water-damage-flood-cut-michigan-secondary.png",
+    heroAlt: "New drywall installed after water damage restoration in Metro Detroit",
+    secondaryImage: "/blog/basement-drywall-finishing-metro-detroit-secondary.png",
+    secondaryAlt: "Freshly mudded and sanded basement drywall ready for primer in Michigan",
+    body: `
+If a wall feels damp, shows beads of water, or grows dark spots only when it is cold outside, it is almost always condensation. Warm indoor air holds moisture from showers, cooking, laundry and breathing. When that air touches a wall surface that is colder than the air's dew point, the moisture turns to water on the paint. It happens on outside walls, in corners and behind furniture, because those are the coldest surfaces in the house. A little of it wiped dry does no harm. Weeks of it, every winter, will ruin the paint and then the drywall.
+
+This is when it starts in Metro Detroit. The cold arrived in the first week of November, the first lake effect snowflakes were in the forecast by November 12, and furnaces across Wayne, Oakland and Macomb counties are now running every day with the windows shut. The house is closed up, the humidifier is back on, and the outside walls are cold for the first time since spring.
+
+## Condensation or a leak? How to tell
+
+The repair is different, so sort this out first.
+
+- **It comes and goes with the temperature.** Condensation shows up on the coldest mornings and fades when it warms up. A leak follows rain, a thaw, or someone using the plumbing.
+- **It is on an outside wall.** Condensation favors exterior walls, outside corners, the strip where the wall meets the ceiling, and the wall around windows. Dampness in the middle of an interior wall points to a pipe.
+- **It is spread out and on the surface.** Condensation is a wide film, a row of drips, or a patch of gray or black speckles. A leak makes a stain with a brown ring, a bulge, or a line running down from one point.
+- **It is behind something.** A dresser, a bed or a full closet against an outside wall blocks warm air from reaching the wall, so the surface behind it gets colder and stays wet longer.
+- **A brown stain on the ceiling near the outside wall after snow** is a different problem, usually an ice dam or a roof leak. See [water-damaged ceiling drywall after a roof leak](/blog/water-damaged-ceiling-drywall-after-roof-leak/).
+
+## Why it happens in Metro Detroit houses
+
+- **Older homes with little in the walls.** Many pre-war houses in Detroit, Dearborn, Hamtramck and Ferndale have plaster or drywall over wall cavities with thin insulation or none. The inside face of those walls gets very cold in a hard freeze.
+- **Post-war ranches and colonials.** In Warren, Livonia, Royal Oak and Southfield, the usual cold spots are outside corners, closets on exterior walls, and the top of the wall where the attic insulation thins out at the eaves.
+- **Newer, tighter houses.** A house that leaks little air holds its humidity. A furnace humidifier left at its fall setting when the temperature drops is one of the most common causes we see.
+- **Bathrooms and kitchens.** A bath fan that is weak, not used, or that vents into the attic leaves the shower's moisture in the house. It lands on the coldest wall or ceiling nearby.
+- **Finished basements.** Drywall on framing set close to a concrete foundation wall sits next to a cold, sometimes damp surface all winter. Our [basement drywall finishing guide](/blog/basement-drywall-finishing-metro-detroit/) covers how that wall should be built.
+
+## What condensation does to drywall
+
+Drywall is gypsum between two sheets of paper, and the paper is the weak point.
+
+- **First the paint.** It dulls, then bubbles or peels, often in a strip along the ceiling line or in a corner.
+- **Then the joints.** Tape lifts and joint compound softens, so seams and corners that were invisible begin to show.
+- **Then the paper face.** Paper that stays damp is food for mold. Speckles that wipe off the paint are a surface problem. Staining that comes back from under the paint, or a musty smell from the wall, means it is in the board.
+- **Then the gypsum.** Board that has been wet over and over turns soft and crumbly and will no longer hold a screw or a patch.
+
+Press on the area with your thumb. Firm board with marks only on the paint can usually be cleaned, dried, sealed with a stain-blocking primer and repainted. Board that is soft, swollen, crumbling, or stained through from the back needs to be cut out.
+
+## What to do about it
+
+Stop the water first. A repair made over a wall that still gets wet every cold night will fail the same way.
+
+- **Lower the indoor humidity.** Turn the humidifier down as the temperature outside drops. If the windows are fogging or dripping, the air is too humid for the weather.
+- **Run the fans.** Use the bath fan during a shower and for a while after, and the range hood when cooking, and make sure both vent outdoors.
+- **Let air reach the wall.** Pull furniture a few inches off outside walls and do not pack exterior-wall closets tight to the wall.
+- **Keep the heat even.** A closed-off, unheated room has the coldest walls in the house.
+- **Deal with the cold spot.** If one corner or one strip of wall is wet every winter, the insulation or air sealing behind it is the real fix, and it is easiest to do while the damaged drywall is already open.
+
+Then the drywall. Damaged sections are cut back to firm, clean board, the cavity is checked and allowed to dry, new board is hung, taped and finished, and the texture is matched so the patch does not show. If you find a large area of mold, or anyone in the house is sensitive to it, have a mold remediation company look at it before the wall is opened.
+
+## What drives the cost
+
+We do not price this from a description, because a few things change the job:
+
+- **How much board is soft or stained,** and whether it is a wall, a corner or a ceiling.
+- **What is behind it,** and whether the cavity needs time to dry or insulation work before it is closed.
+- **The texture and finish** to be matched, and whether the room needs paint afterward.
+- **Whether mold remediation** has to happen before the drywall work.
+
+Call (313) 236-4558 for a price on your job.
+
+## Drywall repair for damp and stained walls in Metro Detroit
+
+BH Drywall Metro Detroit handles [drywall repair](/services/drywall-repair/) and [water damage drywall repair](/services/water-damage-drywall-repair/), from a peeling corner to a full wall replaced and finished, across Wayne, Oakland and Macomb counties, from Detroit and Dearborn to Livonia, Southfield, Royal Oak, Troy and Warren.
+
+If a wall in your home is damp, stained or soft this winter, call us at (313) 236-4558 or send the [contact form](/quote/) with a photo of the wall. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
+  {
     slug: "cracked-drywall-corner-bead-repair-metro-detroit",
     title: "Why Is My Drywall Corner Cracking? Corner Bead Repair in Metro Detroit Homes",
     metaTitle: "Cracked Drywall Corner Bead Repair | Metro Detroit",
