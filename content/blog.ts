@@ -19,6 +19,80 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "smoke-damaged-drywall-clean-or-replace-detroit",
+    title: "Does Smoke-Damaged Drywall Need to Be Replaced? A Metro Detroit Guide After a House Fire",
+    metaTitle: "Smoke-Damaged Drywall: Clean or Replace? | Metro Detroit",
+    excerpt:
+      "Drywall that only has a light film of smoke on the paint can usually be cleaned, sealed and repainted. Board that is charred, soaked by the fire hose, stained through, or still smells after cleaning has to be cut out and replaced. Here is how to tell which you have after a fire in a Metro Detroit home.",
+    category: "Residential",
+    readMinutes: 6,
+    // Local noon on purpose, same as the other posts: a bare date prints a day early.
+    date: "2026-12-07T12:00:00-04:00",
+    heroImage: "/blog/drywall-hole-repair-vs-large-patch-hero.png",
+    heroAlt: "A section of wall cut out and replaced with new drywall, taped and mudded, in a Metro Detroit home",
+    secondaryImage: "/blog/new-construction-drywall-phases-secondary.png",
+    secondaryAlt: "Stacked new drywall sheets and finishing tools ready for a rebuild",
+    body: `
+Not always. Drywall that only has a light film of smoke on the paint, and is dry and firm, can usually be cleaned, sealed with a stain-blocking primer and repainted. Drywall that is charred, blistered, soaked by the fire hose, stained through to the back, or that still smells of smoke after it has been cleaned has to be cut out and replaced. The room where the fire started almost always needs new board. The rooms around it often do not.
+
+This is the time of year it comes up. Furnaces, space heaters and holiday cooking are all running, and in the first two days of December alone Detroit firefighters answered early-morning house fires on the west side and the northwest side. The Detroit Fire Department has been urging home heating safety since a deadly space heater fire in October. When the smoke clears, the question every family asks next is what can be saved.
+
+## First, three things that come before the drywall
+
+- **Wait until the house is released.** Do not go back in until the fire department says it is safe, and have the electrical and the furnace checked before power and heat go back on.
+- **Air it out and protect yourself.** Soot is fine, oily and irritating. Open windows, wear gloves and a proper mask while you look around, and keep children and pets out of the affected rooms.
+- **Take photos of everything before anything is cleaned or removed,** every wall and ceiling, close up and from across the room. You will want them later.
+
+## How to tell if a wall can be cleaned
+
+Look at the board, then press on it.
+
+- **Light gray film that wipes off on a dry sponge.** This is surface smoke. The board is usually fine.
+- **Yellow or brown staining that is the same all over the wall.** Typical of a kitchen fire or a smoldering fire. It can often be cleaned and sealed if the board is firm.
+- **Firm, dry board when you press with your thumb.** A good sign. Paper that is intact and gypsum that is hard can take a cleaning and a primer.
+- **Smoke only on the surface, not around outlets and switch plates.** Pull a cover plate. If the inside edge of the box hole is clean, smoke probably did not travel through the wall cavity.
+
+## When the drywall has to be replaced
+
+- **Charring, blistering or bubbled paper.** Heat has damaged the paper face, and the board has lost its strength.
+- **It got wet putting the fire out.** Drywall soaked by hose water goes soft and can grow mold within days, the same as any [water-damaged drywall](/services/water-damage-drywall-repair/).
+- **Stains that bleed back through primer,** or heavy black soot that does not come off with a dry sponge.
+- **Smoke inside the wall.** Soot around outlet boxes, at the top of the wall or along the ceiling line means smoke got into the cavity. Cleaning the face will not reach it, and the insulation behind it holds the odor.
+- **A smell that comes back.** If a room still smells of smoke a few weeks after cleaning, especially on warm or humid days, the odor is in the board or the cavity, not on the paint.
+
+Ceilings take more smoke than walls because smoke rises, so the ceiling in the fire room is very often a replace even when the lower walls clean up.
+
+## Older Metro Detroit houses: plaster and smoke
+
+Many pre-war homes in Detroit, Dearborn, Hamtramck, Ferndale and Royal Oak still have plaster walls, often patched with drywall over the years. Plaster is harder than drywall and often cleans better, but it cracks in the heat and the lath behind it can char. Cracks that open after a fire, or plaster that sounds hollow when you tap it, usually mean that section comes down and is replaced with drywall. Our [plaster repair vs drywall guide](/blog/plaster-repair-vs-drywall-metro-detroit/) explains how the two are matched so the new wall does not stand out.
+
+## The order the work is done in
+
+- **Soot and odor cleanup comes first,** usually by a fire restoration company, because sanding or cutting drywall in a house full of loose soot spreads it everywhere.
+- **Damaged board is cut out** back to clean, firm material, and the cavity is checked, cleaned and allowed to dry.
+- **Insulation that smells of smoke is replaced** while the wall is open.
+- **New drywall is hung, taped and finished,** and the texture is matched to the walls that stayed.
+- **Every surface that stays gets a stain- and odor-blocking primer** before paint, so old smoke staining does not bleed through the new color.
+
+## What drives the cost
+
+We do not price smoke damage from a description, because the job depends on a few things:
+
+- **How many rooms and ceilings** are affected, and how much board has to come out.
+- **Whether the walls are drywall or plaster,** and what is behind them.
+- **Whether the walls got wet** when the fire was put out.
+- **The texture and finish** to match, and how much priming and paint follows.
+
+Call (313) 236-4558 for a price on your job.
+
+## Drywall repair after a fire in Metro Detroit
+
+BH Drywall Metro Detroit handles [drywall repair](/services/drywall-repair/), from a single smoke-stained ceiling to whole rooms rebuilt and finished, across Wayne, Oakland and Macomb counties, from Detroit and Dearborn to Livonia, Southfield, Royal Oak, Troy and Warren.
+
+If your home has smoke damage, call us at (313) 236-4558 or send the [contact form](/quote/) with photos of the walls and ceilings. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
+  {
     slug: "condensation-on-walls-in-winter-drywall-michigan",
     title: "Why Are My Walls Wet in Winter? Condensation and Drywall in Metro Detroit Homes",
     metaTitle: "Why Are My Walls Wet in Winter? | Metro Detroit",
