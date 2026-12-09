@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   // pages instead. Same absolute pattern the 11 detail pages got in d31c5e0.
   title: { absolute: "Drywall Services in Metro Detroit, MI | BH Drywall" },
   description:
-    "All drywall services from BH Drywall Metro Detroit — repair, residential, commercial, smooth finish, framing, water damage, texture, ceilings, and new construction.",
+    "All drywall services from BH Drywall Metro Detroit — repair, residential, commercial ceiling installation, smooth finish, framing, water damage, texture, and new construction.",
   alternates: { canonical: `${BIZ.url}/services` },
 };
 
@@ -30,7 +30,7 @@ export default function ServicesPage() {
             Full-service <span className="text-brass-gradient">Metro Detroit</span> drywall contractor.
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-ink-200">
-            Eleven specialized service lines, one local team. Tap any card for details, cost factors, and example jobs.
+            Drywall, commercial ceiling installation, and build-out work from one local team. Tap a card for the scope.
           </p>
         </div>
       </section>

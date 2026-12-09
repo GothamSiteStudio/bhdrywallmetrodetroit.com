@@ -6,6 +6,21 @@ import { SERVICES } from "@/content/services";
 import { Logo } from "./Logo";
 import { ContactCTA } from "./ContactCTA";
 
+const FOOTER_SLUGS = [
+  "commercial-ceilings",
+  "drop-ceiling-installation",
+  "suspended-ceiling-grid",
+  "acoustical-ceiling-tile-replacement",
+  "commercial-drywall-ceilings",
+  "commercial-drywall",
+  "retail-restaurant-buildouts",
+  "drywall-repair",
+];
+
+function footerServices() {
+  return FOOTER_SLUGS.map((slug) => SERVICES.find((s) => s.slug === slug)).filter((s): s is NonNullable<typeof s> => Boolean(s));
+}
+
 export function Footer() {
   return (
     <footer className="border-t border-ink-800 bg-ink-950 pb-28 pt-12 md:pb-12 md:pt-16">
@@ -44,10 +59,10 @@ export function Footer() {
             <ChevronDown className="h-4 w-4 text-ink-400 transition-transform group-open:rotate-180 md:hidden" />
           </summary>
           <ul className="grid grid-cols-2 gap-x-3 gap-y-1.5 pb-4 text-sm text-ink-300 md:mt-3 md:grid-cols-1 md:pb-0">
-            {SERVICES.slice(0, 8).map((s) => (
+            {footerServices().map((s) => (
               <li key={s.slug}>
                 <Link href={`/services/${s.slug}`} className="inline-block py-1.5 hover:text-brass-300">
-                  {s.shortName}
+                  {s.slug === "commercial-ceilings" ? "Commercial ceiling installation" : s.shortName}
                 </Link>
               </li>
             ))}

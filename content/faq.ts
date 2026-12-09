@@ -80,7 +80,7 @@ export const FAQ_SECTIONS: FAQSection[] = [
       },
       {
         q: "Do you install ceilings?",
-        a: "Yes — gypsum ceilings and suspended acoustical grid/tile systems for offices and retail.",
+        a: "Yes. Commercial ceiling installation covers drop and suspended grids, lay-in and tegular acoustical tile, and gypsum lids for offices, medical, retail, schools, and warehouses. Residential popcorn removal is a separate service. Call (313) 236-4558.",
       },
     ],
   },

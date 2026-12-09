@@ -50,7 +50,7 @@ export default function QuotePage() {
           <div>
             <h2 className="font-display text-2xl font-bold text-white md:text-3xl">What you can ask about</h2>
             <p className="mt-3">
-              Repairs, residential hang/finish, Level 5 skim, commercial TI, metal framing, acoustical ceilings, popcorn removal, water-damage rebuild, and new-construction work. Pick the closest category and we&apos;ll clarify when we call you back.
+              Repairs, residential hang/finish, Level 5 skim, commercial TI, metal framing, commercial ceiling installation, popcorn removal, water-damage rebuild, and new-construction work. Pick the closest category and we&apos;ll clarify when we call you back.
             </p>
           </div>
 

@@ -51,6 +51,40 @@ export function serviceJsonLd(slug: string) {
   };
 }
 
+/** Service node for a page. No offers, prices, or ratings — this site publishes none. */
+export function ceilingServiceJsonLd(opts: {
+  name: string;
+  description: string;
+  url: string;
+  areaName?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: opts.name,
+    serviceType: opts.name,
+    description: opts.description,
+    provider: { "@id": `${BIZ.url}/#business` },
+    areaServed: {
+      "@type": opts.areaName && opts.areaName !== "Metro Detroit, MI" ? "City" : "AdministrativeArea",
+      name: opts.areaName ?? "Metro Detroit, MI",
+    },
+    url: opts.url,
+  };
+}
+
+export function faqPageJsonLd(faqs: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
 export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
   return {
     "@context": "https://schema.org",
