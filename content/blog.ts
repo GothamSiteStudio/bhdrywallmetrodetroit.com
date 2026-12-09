@@ -278,7 +278,7 @@ Commercial drywall is not “residential, but bigger.” Fire ratings, shaft wal
 - Soffits for HVAC, lighting, and exposed structure concealment in loft-style spaces.
 - Damage repair after fixture removal — anchor holes, cart impacts, prior tenant shortcuts.
 
-We coordinate with electricians and sprinkler fitters so ceiling grid and drywall close-in order avoids rework. Night and weekend shifts are available when storefronts cannot shut down weekdays.
+We coordinate with electricians and sprinkler fitters so ceiling grid and drywall close-in order avoids rework. The lid itself — drop ceiling, ACT tile, or a gypsum soffit — is [commercial ceiling installation](/services/commercial-ceilings/). Night and weekend shifts are available when storefronts cannot shut down weekdays.
 
 ### Retail and hospitality pressures
 
@@ -370,7 +370,7 @@ Flat ceilings brighten rooms and help listings photograph better in Ferndale, Ro
 
 ## Schedule with BH Drywall Metro Detroit
 
-We walk ceilings, ask build year, recommend testing path, and scope scrape, skim, sand, and prime as one integrated job — not a low scrape number that hides skim reality. Full scope, containment detail, and example jobs live on our [popcorn ceiling removal](/services/popcorn-ceiling-removal/) service page.
+We walk ceilings, ask build year, recommend testing path, and scope scrape, skim, sand, and prime as one integrated job — not a low scrape number that hides skim reality. Full scope, containment detail, and example jobs live on our [popcorn ceiling removal](/services/popcorn-ceiling-removal/) service page. Popcorn in a house is not a commercial grid. Offices and retail use [commercial ceiling installation](/services/commercial-ceilings/) — suspended tile and gypsum lids, not a scrape-and-skim.
 
 Phone (313) 236-4558 for popcorn ceiling removal and resurfacing across Metro Detroit MI. You get straight talk on asbestos era homes, containment, and a ceiling that finally matches the walls you already upgraded.
 `,
@@ -962,7 +962,7 @@ Call (313) 236-4558 for a price on your job.
 
 ## Ceiling crack repair in Metro Detroit
 
-BH Drywall Metro Detroit repairs cracked seams, popped fasteners and corner cracks in homes across Wayne, Oakland and Macomb counties, and we tell you plainly when a crack is cosmetic and can wait. See our [drywall repair in Metro Detroit](/services/drywall-repair) page for the kind of work we take on.
+BH Drywall Metro Detroit repairs cracked seams, popped fasteners and corner cracks in homes across Wayne, Oakland and Macomb counties, and we tell you plainly when a crack is cosmetic and can wait. See our [drywall repair in Metro Detroit](/services/drywall-repair) page for the kind of work we take on. A cracked gypsum seam in a house is not a commercial grid problem. Offices and retail with stained tile or a wavy suspended ceiling are [commercial ceiling installation](/services/commercial-ceilings/).
 
 To have a cracked ceiling looked at, call us at (313) 236-4558 or send the [contact form](/quote) with a photo of the crack. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
 `,
@@ -1036,7 +1036,7 @@ Call (313) 236-4558 for a price on your job.
 
 ## Water damaged ceiling repair in Metro Detroit
 
-BH Drywall Metro Detroit cuts out and replaces water damaged ceiling drywall, re-tapes seams and matches texture in homes across Wayne, Oakland and Macomb counties. We will tell you plainly when a stain only needs primer and paint. See our page on [water damaged drywall repair in Metro Detroit](/services/water-damage-drywall-repair) for the work we take on.
+BH Drywall Metro Detroit cuts out and replaces water damaged ceiling drywall, re-tapes seams and matches texture in homes across Wayne, Oakland and Macomb counties. We will tell you plainly when a stain only needs primer and paint. See our page on [water damaged drywall repair in Metro Detroit](/services/water-damage-drywall-repair) for the work we take on. A brown ring in commercial acoustical tile is a different repair — often a panel swap if the grid is still straight — covered under [commercial ceiling installation](/services/commercial-ceilings/).
 
 To have a stained or sagging ceiling looked at, call us at (313) 236-4558 or send the [contact form](/quote) with a photo of the ceiling. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
 `,
@@ -1087,7 +1087,7 @@ If the marks are few and spread out, drywall with access panels works well. If o
 - **Wiring you expect to change**, such as a future bar, a home theater or a bedroom.
 - **Enough height to spare**, usually in newer homes with taller basement walls.
 
-We install and repair suspended ceilings as well as drywall. Our [acoustical ceilings](/services/acoustical-ceilings) page covers grid and tile work.
+A house basement is not a commercial ceiling. Offices, clinics, and stores are a different grid, tile, and schedule, covered under [commercial ceiling installation](/services/commercial-ceilings/). We install and repair suspended ceilings in houses as well as drywall.
 
 ## The hybrid most basements end up with
 
@@ -1447,6 +1447,177 @@ Call (313) 236-4558 for a price on your job.
 BH Drywall Metro Detroit repairs and finishes drywall and plaster across Wayne, Oakland and Macomb counties, from Detroit, Dearborn and Hamtramck to Livonia, Southfield, Royal Oak, Troy and Warren.
 
 If you are planning a repair in an older home, call us at (313) 236-4558 or send the [contact form](/quote/) with photos of the wall or ceiling and the year the house was built. We are open Sunday through Thursday from 9:00 AM to 5:00 PM and Friday from 9:00 AM to 12:00 PM, and closed on Saturdays.
+`,
+  },
+  {
+    slug: "drop-ceiling-vs-drywall-ceiling-offices",
+    title: "Drop Ceiling vs Drywall Ceiling for Offices in Metro Detroit",
+    metaTitle: "Drop Ceiling vs Drywall Ceiling for Offices",
+    excerpt:
+      "Offices in Metro Detroit use both lids. Here is when a drop ceiling belongs over the workstations and when a gypsum ceiling belongs in the lobby.",
+    category: "Commercial",
+    readMinutes: 8,
+    date: "2026-12-02T12:00:00-05:00",
+    heroImage: "/photos/gen--ceiling-grid.png",
+    heroAlt: "Suspended acoustical ceiling grid in a commercial office",
+    secondaryImage: "/photos/gen-v2--drywall-lift-hang.png",
+    secondaryAlt: "Drywall lift raising a gypsum sheet for a hard-lid ceiling",
+    body: `
+An office in Metro Detroit almost never wants one ceiling for the whole suite. The lobby wants a painted plane. The workstation floor wants a lid you can open when the network vendor shows up. The conference room wants to be quiet. Those are three different assemblies, and calling all of them "the ceiling" is how a tenant improvement gets priced as grid and then fails the lobby walkthrough.
+
+BH Drywall Metro Detroit installs both. This note is the comparison. The install sequence is [drop ceiling installation](/services/drop-ceiling-installation/). The hard lid, the soffit, and the bulkhead are [commercial drywall ceilings](/services/commercial-drywall-ceilings/). The full commercial scope, including tile, ratings, and phasing, is [commercial ceiling installation](/services/commercial-ceilings/).
+
+## What you are actually choosing
+
+A drop ceiling is a metal grid hung below the deck, closed with acoustical ceiling tile. Lift a tile and the plenum is there: VAV boxes, cable, junction boxes, sprinkler pipe. A drywall ceiling is gypsum hung and taped into a continuous surface. Getting into it later means an access panel or a cut.
+
+Neither one is the upgraded version of the other. A grid is the right tool when access is the point. Gypsum is the right tool when the room should not show a module. Houses confuse this further because a basement drop ceiling is about pipes and headroom. An office drop ceiling is about a leased floor that will be re-cabled. Our note on [drywall or a drop ceiling in a basement](/blog/basement-ceiling-drywall-or-drop-ceiling-pipes-ducts/) is the residential version. Do not use it to spec a Troy or Southfield suite.
+
+## Where the drop ceiling wins in an office
+
+- **Open and private offices that will change.** Furniture plans move. Cable gets added. A tile comes out in a minute. A gypsum lid becomes a patch.
+- **Floors with a real plenum.** If the mechanical drawings show devices serviced from below across the room, grid is the honest lid.
+- **A match to the rest of the building.** Multi-tenant floors in Southfield, Troy, and Novi already have a module and a tee face. A new suite that invents a different grid has to meet the corridor somewhere. Matching the building is usually cheaper and cleaner than a custom module that dies at the door.
+- **Sound you can specify with a panel.** NRC for an open office that echoes. CAC for a private office that should not leak speech into the next room through the plenum. You pick the tile. You do not get both for free from "the white one."
+
+The grid loses when there is not enough depth to tip a tile out, when the design is a hard lobby, and when someone hopes a grid will act as a fire separation it was not listed for.
+
+## Where the drywall ceiling wins
+
+- **Lobbies, reception, and any room with a tall glass line.** Joints in a Level 4 lid show under raking light. That is an argument for Level 5, not an argument for hiding the room behind fissured tile if the architecture wants a plane.
+- **Dining rooms and client-facing feature space** inside an office building, where a grid reads as back-of-house.
+- **A fascia or a cloud against an exposed deck.** The center of the room stays open. The edge is a framed gypsum line. An acoustic cloud, the manufactured panel kind, is a third product and is not the same as a taped gypsum island.
+- **A shallow deck** where a grid would sit on the duct and the first stained tile could not come down.
+
+Drywall loses when the IT closet, the VAV, and the junction boxes all need to be reached from the room below and nobody drew access panels. We will say so before we hang a lid you have to cut open in six months.
+
+## The line between them
+
+The useful office is both, with the change of material at a bulkhead or a door, not in the middle of a corridor. The bulkhead is framed, finished to the lobby's level, and gives the grid a straight molding to land on. Cut tiles are planned so the border is a real tile width, not a sliver. Lights and diffusers are located in the module before the mains go up.
+
+Doing the gypsum first or the grid first depends on the other trades. We do not close either ceiling over rough-in that still needs an inspection. On an occupied floor the noisy part — hanger drilling and any demolition — is scheduled outside public hours when the scope says so. Finish coats on a gypsum lid need drying time. July humidity in Michigan is not a suggestion. The schedule has to include it.
+
+## How the cost compares, without a fake number
+
+This site does not publish prices, and a comparison is not a quote. For the same square footage, a grid is usually the shorter calendar: hangers, tees, tile, and devices can close in fewer trips than board, tape, dry time, and sanding. A gypsum lid of that same area takes longer, and a Level 5 skim under glass takes longer than a Level 4 lid in a back room. The bulkhead that joins them is framing plus finish, and it is easy to leave out of a "just the ceiling" number.
+
+What moves either number: height and whether a lift fits, after-hours access, the tile or the finish level, a rated assembly, and how much furniture has to be protected. One suite is often a few working days after material arrives. A full floor, phased while people are in it, is often measured in weeks. Call (313) 236-4558 and we will walk the lobby and the workstation floor as two ceilings. Office hours are Sunday through Thursday, 9am to 5pm, and Friday until noon.
+
+The longer factor list is the [commercial ceiling installation cost guide](/blog/commercial-ceiling-installation-cost-guide-metro-detroit/). If the question is only "can we swap the stained tile," that is [ACT tile replacement versus a full re-grid](/blog/act-tile-replacement-vs-full-regrid/), not this comparison.
+`,
+  },
+  {
+    slug: "commercial-ceiling-installation-cost-guide-metro-detroit",
+    title: "Commercial Ceiling Installation Cost Guide for Metro Detroit",
+    metaTitle: "Commercial Ceiling Installation Cost Guide Metro Detroit",
+    excerpt:
+      "What changes the cost of a commercial ceiling in Metro Detroit: tile versus re-grid versus a gypsum lid, height, occupancy, and ratings. Ranges, not a quote.",
+    category: "Commercial",
+    readMinutes: 8,
+    date: "2026-12-04T12:00:00-05:00",
+    heroImage: "/photos/service-hero-safes.png",
+    heroAlt: "Commercial suspended ceiling before the tile is closed in",
+    secondaryImage: "/blog/commercial-tenant-drywall-detroit-hero.png",
+    secondaryAlt: "Commercial interior framed during a Metro Detroit tenant build-out",
+    body: `
+People ask what commercial ceiling installation costs in Metro Detroit before they know whether they need six tiles or a new grid. Those are not the same job, and this site does not publish a price list or turn a photo into a bid. This guide is the list of things that move the number, and the way the scopes usually compare, so the walkthrough starts from the right scope. It is not a quote. Call (313) 236-4558 for a number on your rooms.
+
+The service page is [commercial ceiling installation](/services/commercial-ceilings/). The office comparison between the two lids is [drop ceiling versus a drywall ceiling](/blog/drop-ceiling-vs-drywall-ceiling-offices/).
+
+## The four scopes, from smaller to larger
+
+**Tile replacement.** The grid is level, rust-free, and the right module. Panels are stained, sagging, or punctured. Once the edge, the tee face, and the pattern are identified, this is the small end of commercial ceiling work. It is often a short visit, scheduled around the people in the room. It gets larger if the pattern is discontinued, if the lid is a rated assembly that needs the right panel and hold-down clips, or if a high lobby needs a lift after hours. Details are on [acoustical ceiling tile replacement](/services/acoustical-ceiling-tile-replacement/).
+
+**Partial grid repair.** A rusted corner, a few mains cut around a duct, a bay that sags. New tile will not flatten bad metal. The repair is local [suspended ceiling grid](/services/suspended-ceiling-grid/) work, and the new tees have to match the face and the duty of the ceiling that stays. A single suite is commonly measured in days after material is on site, because the new metal still has to be leveled to the old.
+
+**Full re-grid.** The suspension comes down, hangers go back to structure, and every light and diffuser is coordinated into the module. This is several times the work of replacing tile. One office suite is often a few working days of crew time after the material arrives. A floor, a school wing, or a multi-tenant corridor is often measured in weeks. Doing it while the building stays open stretches the calendar even when the labor hours are similar, because the work is broken into rooms and nights. That install is [drop ceiling installation](/services/drop-ceiling-installation/).
+
+**Commercial drywall ceiling.** Board, tape, drying, and sanding do not fit in one shift. For the same square footage this is the longer calendar, and a Level 5 skim under a glass wall is longer than a Level 4 lid in a back room. Soffits and bulkheads add framing before any board goes up. See [commercial drywall ceilings](/services/commercial-drywall-ceilings/).
+
+A lobby in gypsum plus a workstation floor in grid is two of these scopes sharing one mobilization. Price them separately in your head even if they are one contract. The bulkhead between them is not free.
+
+## What moves the number inside a scope
+
+- **Height and the lift.** A one-story flex suite in Livonia is not a downtown Detroit tower. Freight elevators, docks, and whether the lift fits the corridor change both labor and the calendar.
+- **Occupancy.** Empty suite versus a clinic that stays open. Protection, daily cleanup, and after-hours hanger work are real line items. They are not a surprise at the end if they are in the scope.
+- **The spec, not the color.** Lay-in versus tegular, 15/16 versus 9/16, standard mineral fiber versus a high-CAC or washable panel, Level 4 versus Level 5. A look-alike carton is not the spec.
+- **Ratings and bracing.** A fire-rated assembly means the grid, the tile, the clips, and the fixture protection that listing names. Southeast Michigan is low-seismic, but the drawing may still call for hanger spacing and posts at lights. We install the sheet. We do not invent a rating, and we do not skip a post the detail shows.
+- **The plenum.** Duct hard against the elevation, hangers that were tied to pipe, cable tray in the way. A congested deck is slower than an empty one, and sometimes it means the elevation on the drawing does not work.
+- **Whether the deck is already clear.** Demolition of an old grid, bagging tile, and testing a panel if its age raises an asbestos question all happen before the new ceiling starts.
+- **Building rules.** Mall and outlet centers in Novi and Auburn Hills, and Class-A buildings in Troy, tell you when a lift is allowed. That window can matter more than the square footage.
+
+## What we will not do with a cost question
+
+We will not give you a per-foot number on the phone and let it become the bid. Square footage without height, occupancy, and the tile or gypsum spec is not a scope. We will not match a discontinued tile and call it the original. We will not price a re-grid as a tile swap because the photo only showed the stain.
+
+Bring the drawing if you have one, or a photo of the ceiling looking down the corridor plus a photo of an open tile showing the tee and, if you can get it safely, the backstamp. We walk the rest. The scope that comes back names the rooms, the module or the finish level, what is being replaced, and the hours. That is the document to compare, not a unit rate with the access left out.
+
+Armstrong, USG, and CertainTeed are the lines we are usually matching or installing. The brand is not the price. The edge, the duty, and whether the whole room has to change so a new carton does not polka-dot an old field — those are the price.
+
+## Timeline alongside the cost
+
+Material lead time sits in front of crew time. A stock lay-in panel is not the same wait as a tegular panel with a specific CAC. Say so in the schedule. After the material is in the building, use the ranges above: a short visit, a few days, or weeks, depending on the scope and whether the floor stays occupied. A gypsum lid adds drying between coats. Do not let a painter's start date erase that.
+
+Office hours are Sunday through Thursday, 9am to 5pm, and Friday 9am to noon. Saturday the office is closed. After-hours crew time is something we schedule in the scope. It is not a standing overnight dispatch. City pages for the corridors we ceiling most often are linked from [commercial ceiling installation](/services/commercial-ceilings/), including Detroit, Troy, Southfield, Warren, and Novi.
+`,
+  },
+  {
+    slug: "act-tile-replacement-vs-full-regrid",
+    title: "ACT Tile Replacement vs a Full Re-Grid",
+    metaTitle: "ACT Tile Replacement vs Full Re-Grid",
+    excerpt:
+      "Stained acoustical tile does not always mean a new ceiling. Here is how to tell a tile replacement from a suspended-grid rebuild in a Metro Detroit suite.",
+    category: "Commercial",
+    readMinutes: 7,
+    date: "2026-12-08T12:00:00-05:00",
+    heroImage: "/blog/commercial-tenant-drywall-detroit-secondary.png",
+    heroAlt: "Finished commercial interior with a closed ceiling ready for paint and fixtures",
+    secondaryImage: "/photos/gen--ceiling-grid.png",
+    secondaryAlt: "Acoustical ceiling tile set in a suspended grid",
+    body: `
+A property manager sees brown rings and asks for new ceiling tile. Sometimes that is the whole job. Sometimes the rings are the only thing that photographed, and the grid above them is rusted, cut apart, or hung from a duct. Replacing the acoustical ceiling tile, ACT, on a bad grid gives you new stains' neighbors sitting on a wave. This is how we separate the two scopes in Metro Detroit. It is not a price. The factor list is the [commercial ceiling installation cost guide](/blog/commercial-ceiling-installation-cost-guide-metro-detroit/).
+
+## Replace the tile when the metal is still a ceiling
+
+Tile replacement is the right scope when all of these are true:
+
+- The mains are straight when you look down the corridor.
+- Hangers are on the structure, not tied to duct or all-thread that belongs to a pipe.
+- The wall angle is intact, not rusted through along a leak.
+- Tees were not notched around a renovation and left without support.
+- The module is staying. You are not changing 2×4 to 2×2, or 15/16 to 9/16, to take a new light.
+- The panel can be matched, or you are willing to re-tile the whole view in one carton so a new white square is not a polka dot.
+
+The match is the module, the edge, and the tee. Lay-in sits on the grid. Tegular steps past it, and the reveal has to fit that tee face. "2×2 white" is how the wrong carton gets ordered. Armstrong, USG, and CertainTeed make most of what is already up. If the pattern is discontinued we say so before install. The choices are a closest panel you accept in writing, or a full-room re-tile. We do not call a near-match the original.
+
+A light mark on a washable face can sometimes be cleaned. A water ring, a sag, or a tile that has gone soft gets replaced, and the leak or the sweating pipe gets fixed first. Painting tile is not a repair. On a fire-rated lid, the replacement panel and the hold-down clips have to belong to that assembly. A standard office tile in a rated corridor is not a savings. The procedure is written up on [acoustical ceiling tile replacement](/services/acoustical-ceiling-tile-replacement/).
+
+There is no magic count of bad tiles. Thirty matched panels in a sound grid are still a tile job. Four panels in a hinged main are not.
+
+## Re-grid when the suspension is the problem
+
+A full or partial re-grid is the scope when the metal cannot hold a flat tile:
+
+- The ceiling waves or a bay sags next to a duct that was added later.
+- Wires were removed to make room for that duct and never replaced.
+- Mains are spliced with a lap that hinges.
+- The perimeter angle is gone to rust.
+- The module has to change.
+- So many discontinued patterns already share the room that another near-miss makes it worse.
+
+New hangers go to the deck. New mains are leveled to a datum, not to the memory of the old ceiling. Borders get re-centered. Devices go back into the module instead of overlapping a tee. If only part of the floor is bad, we stop the new grid at a bulkhead, a door, or a corridor line so two modules do not collide in open view. That metal work is [suspended ceiling grid](/services/suspended-ceiling-grid/). A ground-up version of the same assembly is [drop ceiling installation](/services/drop-ceiling-installation/).
+
+Taking the old grid down is dusty. On an occupied floor we bag it, keep the corridor walkable, and put the loud part outside public hours when the scope says so. If the tile's age raises an asbestos question, it gets tested before it is broken up. We do not decide that by the color of the fissure.
+
+## A gypsum lid is a third answer
+
+Sometimes the right move is neither. A lobby or a dining room that should not show a grid wants a [commercial drywall ceiling](/services/commercial-drywall-ceilings/), with access panels where something still has to be reached. Re-tiling that room because tile is what the rest of the floor uses will not satisfy the drawing. Say which rooms are which before anyone orders a truck of ACT.
+
+## What to send before the walkthrough
+
+A photo down the corridor shows wave and rust better than a close-up of one stain. A photo up through an open tile shows the tee face and the hanger. The backstamp on a panel, if you can lift one safely, saves a wrong order. We still walk anything that might be a re-grid. We do not price a match from "the ceiling is white."
+
+Call (313) 236-4558. Sunday through Thursday, 9am to 5pm. Friday until noon. The overview of both scopes, plus clouds, ratings, and the city pages, is [commercial ceiling installation](/services/commercial-ceilings/).
 `,
   },
 ];

@@ -14,6 +14,7 @@ import { serviceHero } from "@/lib/photos";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { metaDescription } from "@/lib/meta";
 import insightsJson from "@/content/area-insights.json";
+import { CEILING_CITIES_BY_SLUG } from "@/content/ceiling-cities";
 
 type Insight = {
   tagline?: string;
@@ -286,9 +287,11 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             texture and finish plan.
           </p>
           <p>
-            Commercial and multi-family work includes tenant-improvement partitions, suspended ceilings, metal stud
-            framing, and after-hours punch for property managers. We coordinate with GC schedules and document daily
-            progress for occupied buildings.
+            Commercial and multi-family work includes tenant-improvement partitions,{" "}
+            <Link href={CEILING_CITIES_BY_SLUG[a.slug] ? `/service-areas/${a.slug}/commercial-ceilings/` : "/services/commercial-ceilings/"} className="text-brass-300 underline-offset-2 hover:underline">
+              commercial ceiling installation{CEILING_CITIES_BY_SLUG[a.slug] ? ` in ${a.name}` : ""}
+            </Link>
+            {", metal stud framing, and after-hours punch for property managers. We coordinate with GC schedules and document daily progress for occupied buildings."}
           </p>
           <p>
             What drives the cost: board, finish level, texture, ceiling height, and access. Compare bids using the same

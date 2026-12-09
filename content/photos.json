@@ -146,12 +146,82 @@
   {
     "id": "service-hero-acoustical-ceilings",
     "src": "/photos/service-hero-safes.png",
-    "alt": "Ceilings — BH Drywall Metro Detroit, Metro Detroit, MI",
+    "alt": "Suspended ceiling grid — BH Drywall Metro Detroit, Metro Detroit, MI",
     "category": "service-hero",
     "kind": "hero",
     "services": [
-      "acoustical-ceilings"
+      "commercial-ceilings"
     ],
+    "width": 1600,
+    "height": 900,
+    "ratio": 1.778,
+    "orientation": "landscape",
+    "bytes": 120000,
+    "source": "generated"
+  },
+  {
+    "id": "service-hero-commercial-ceilings",
+    "src": "/photos/gen--ceiling-grid.png",
+    "alt": "Commercial ceiling grid installed in a Metro Detroit office",
+    "category": "service-hero",
+    "kind": "hero",
+    "services": ["commercial-ceilings"],
+    "width": 1600,
+    "height": 900,
+    "ratio": 1.778,
+    "orientation": "landscape",
+    "bytes": 120000,
+    "source": "generated"
+  },
+  {
+    "id": "service-hero-drop-ceiling-installation",
+    "src": "/photos/gen--ceiling-grid.png",
+    "alt": "Drop ceiling installation with a suspended acoustical grid",
+    "category": "service-hero",
+    "kind": "hero",
+    "services": ["drop-ceiling-installation"],
+    "width": 1600,
+    "height": 900,
+    "ratio": 1.778,
+    "orientation": "landscape",
+    "bytes": 120000,
+    "source": "generated"
+  },
+  {
+    "id": "service-hero-suspended-ceiling-grid",
+    "src": "/photos/service-hero-safes.png",
+    "alt": "Suspended ceiling grid tees before tile in a commercial interior",
+    "category": "service-hero",
+    "kind": "hero",
+    "services": ["suspended-ceiling-grid"],
+    "width": 1600,
+    "height": 900,
+    "ratio": 1.778,
+    "orientation": "landscape",
+    "bytes": 120000,
+    "source": "generated"
+  },
+  {
+    "id": "service-hero-acoustical-ceiling-tile-replacement",
+    "src": "/photos/gen--ceiling-grid.png",
+    "alt": "Acoustical ceiling tile in a commercial grid",
+    "category": "service-hero",
+    "kind": "hero",
+    "services": ["acoustical-ceiling-tile-replacement"],
+    "width": 1600,
+    "height": 900,
+    "ratio": 1.778,
+    "orientation": "landscape",
+    "bytes": 120000,
+    "source": "generated"
+  },
+  {
+    "id": "service-hero-commercial-drywall-ceilings",
+    "src": "/photos/gen-v2--drywall-lift-hang.png",
+    "alt": "Drywall lift hanging a commercial gypsum ceiling",
+    "category": "service-hero",
+    "kind": "hero",
+    "services": ["commercial-drywall-ceilings"],
     "width": 1600,
     "height": 900,
     "ratio": 1.778,
@@ -264,7 +334,10 @@
     "category": "ceilings",
     "kind": "work",
     "services": [
-      "acoustical-ceilings"
+      "commercial-ceilings",
+      "drop-ceiling-installation",
+      "suspended-ceiling-grid",
+      "acoustical-ceiling-tile-replacement"
     ],
     "width": 1600,
     "height": 900,
