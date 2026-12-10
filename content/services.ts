@@ -13,6 +13,8 @@ export type Service = {
   bullets: string[];
   intent: "emergency" | "service" | "trust";
   keywords: string[];
+  /** Extra sentence with one internal link, rendered on the shared service template. */
+  crossLink?: { lead: string; href: string; anchor: string; tail: string };
 };
 
 export const SERVICES: Service[] = [
@@ -69,6 +71,12 @@ export const SERVICES: Service[] = [
     ],
     intent: "service",
     keywords: ["commercial drywall detroit", "tenant improvement drywall", "office drywall contractor mi"],
+    crossLink: {
+      lead: "Office, medical, and industrial build-outs usually need a lid as well as partitions. Grid, ACT tile, clouds, and gypsum ceilings are scoped on our",
+      href: "/services/commercial-ceilings/",
+      anchor: "commercial ceiling installation",
+      tail: "page, including drop ceilings and occupied-building phasing.",
+    },
   },
   {
     slug: "retail-restaurant-buildouts",
@@ -87,6 +95,12 @@ export const SERVICES: Service[] = [
     ],
     intent: "service",
     keywords: ["retail drywall detroit", "restaurant buildout drywall", "storefront contractor mi"],
+    crossLink: {
+      lead: "A storefront or restaurant opening is often held up by the ceiling: stained tile, a cut-up grid, or soffits that were never finished. That scope is our",
+      href: "/services/commercial-ceilings/",
+      anchor: "commercial ceiling installation",
+      tail: "work, including washable kitchen tile and a gypsum dining-room lid.",
+    },
   },
   {
     slug: "level-5-smooth-finish",
@@ -183,22 +197,98 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    slug: "acoustical-ceilings",
-    name: "Acoustical Ceilings",
-    shortName: "Ceilings",
+    slug: "commercial-ceilings",
+    name: "Commercial Ceiling Installation",
+    shortName: "Commercial Ceilings",
     icon: Grid3X3,
-    tagline: "Suspended grid, tile, and gypsum ceiling systems.",
+    tagline: "Drop ceilings, ACT tile, and gypsum lids for offices and retail.",
     description:
-      "We install and repair suspended acoustical ceilings for offices, schools, and retail — grid layout, seismic bracing where required, tile replacement, and transitions to gypsum perimeter bulkheads.",
+      "Commercial ceiling installation across Metro Detroit — suspended grid, lay-in and tegular ACT, drywall lids, clouds, and tile replacement for offices, medical, retail, schools, and warehouses.",
     bullets: [
-      "2×2 & 2×4 grid systems",
-      "Tile replacement & cleaning",
-      "Gypsum ceiling liners",
-      "Perimeter bulkheads",
-      "Seismic & fire-rated details",
+      "Drop and suspended grid",
+      "Lay-in and tegular ACT",
+      "Drywall lids and soffits",
+      "Tile replacement",
+      "Occupied-building phasing",
     ],
     intent: "service",
-    keywords: ["acoustical ceiling detroit", "drop ceiling installation mi", "suspended ceiling contractor"],
+    keywords: [
+      "commercial ceiling installation metro detroit",
+      "drop ceiling installation detroit",
+      "acoustical ceiling tile replacement mi",
+    ],
+  },
+  {
+    slug: "drop-ceiling-installation",
+    name: "Drop Ceiling Installation",
+    shortName: "Drop Ceilings",
+    icon: Grid3X3,
+    tagline: "New 2×2 and 2×4 grids, laid out around lights and diffusers.",
+    description:
+      "Drop ceiling installation for Metro Detroit offices, clinics, schools, and retail — layout, hangers, grid, and lay-in or tegular tile, including occupied suites.",
+    bullets: [
+      "2×2 and 2×4 modules",
+      "Layout and even borders",
+      "Lay-in or tegular tile",
+      "Lights and diffuser openings",
+      "Occupied-suite phasing",
+    ],
+    intent: "service",
+    keywords: ["drop ceiling installation metro detroit", "drop ceiling contractor detroit", "install drop ceiling office mi"],
+  },
+  {
+    slug: "suspended-ceiling-grid",
+    name: "Suspended Ceiling Grid",
+    shortName: "Ceiling Grid",
+    icon: Columns3,
+    tagline: "Tee, hanger wire, and re-grid when the metal is done.",
+    description:
+      "Suspended ceiling grid repair and re-grid across Metro Detroit. 15/16 and 9/16 tees, hanger wire back to structure, and a straight transition to the ceiling that stays.",
+    bullets: [
+      "15/16 and 9/16 tees",
+      "Hangers to structure",
+      "Partial re-grid",
+      "Rusted wall-angle repair",
+      "Rated-grid replacement",
+    ],
+    intent: "service",
+    keywords: ["suspended ceiling grid detroit", "ceiling grid repair mi", "regrid drop ceiling metro detroit"],
+  },
+  {
+    slug: "acoustical-ceiling-tile-replacement",
+    name: "ACT Tile Replacement",
+    shortName: "Tile Replacement",
+    icon: Layers,
+    tagline: "Match the edge and the tee before ordering a carton.",
+    description:
+      "Acoustical ceiling tile replacement in Metro Detroit. We match lay-in or tegular ACT, including Armstrong, USG, and CertainTeed, or say when the grid should come down instead.",
+    bullets: [
+      "Lay-in and tegular match",
+      "Stain and sag replacement",
+      "Washable and rated tile",
+      "Discontinued-pattern options",
+      "Hold-down clips on rated lids",
+    ],
+    intent: "service",
+    keywords: ["acoustical ceiling tile replacement detroit", "act tile replacement mi", "replace drop ceiling tiles metro detroit"],
+  },
+  {
+    slug: "commercial-drywall-ceilings",
+    name: "Commercial Drywall Ceilings",
+    shortName: "Drywall Ceilings",
+    icon: Paintbrush,
+    tagline: "Gypsum lids, soffits, and bulkheads at Level 4 or 5.",
+    description:
+      "Commercial drywall ceilings in Metro Detroit — monolithic gypsum lids, soffits, and bulkheads for lobbies, dining rooms, and the line where a hard lid meets a grid.",
+    bullets: [
+      "Level 4 and Level 5 lids",
+      "Soffits and bulkheads",
+      "Gypsum clouds",
+      "Rated gypsum assemblies",
+      "Access panels where required",
+    ],
+    intent: "service",
+    keywords: ["commercial drywall ceiling detroit", "gypsum ceiling contractor mi", "office soffit bulkhead metro detroit"],
   },
   {
     slug: "new-construction-drywall",

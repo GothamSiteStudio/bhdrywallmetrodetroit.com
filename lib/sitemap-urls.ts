@@ -4,6 +4,8 @@ import { BIZ } from "@/lib/business";
 import { SERVICES } from "@/content/services";
 import { AREAS } from "@/lib/areas";
 import { BLOG_POSTS } from "@/content/blog";
+import { CEILING_CITIES } from "@/content/ceiling-cities";
+import { CEILING_SERVICE_SLUGS } from "@/content/ceiling-pages";
 
 /** GitHub Pages export uses trailingSlash; sitemap URLs must match live canonical URLs. */
 const TRAILING_SLASH = process.env.NEXT_EXPORT === "1";
@@ -102,6 +104,20 @@ const LEGACY_SERVICE_STUBS = [
 
 /** The files behind every /services/<slug> and /service-areas/<slug> page. */
 const SERVICE_SOURCES = ["content/services.ts", "app/services/[slug]/page.tsx"];
+const CEILING_PAGE_SOURCES = [...SERVICE_SOURCES, "content/ceiling-pages.ts", "components/site/CeilingArticle.tsx"];
+const CEILING_CITY_SOURCES = [
+  "content/ceiling-cities.ts",
+  "app/service-areas/[slug]/commercial-ceilings/page.tsx",
+  "components/site/CeilingArticle.tsx",
+];
+
+const CEILING_SLUGS = new Set(CEILING_SERVICE_SLUGS);
+
+function servicePriority(slug: string, intent: string): number {
+  if (slug === "commercial-ceilings") return 0.93;
+  if (CEILING_SLUGS.has(slug)) return 0.9;
+  return intent === "emergency" ? 0.92 : 0.88;
+}
 const AREA_SOURCES = [
   "lib/areas.ts",
   "content/service-areas.json",
@@ -143,9 +159,15 @@ export function buildSitemap(): MetadataRoute.Sitemap {
     })),
     ...SERVICES.map((s) => ({
       url: sitemapUrl(`/services/${s.slug}`),
-      lastModified: revised(...SERVICE_SOURCES),
+      lastModified: revised(...(CEILING_SLUGS.has(s.slug) ? CEILING_PAGE_SOURCES : SERVICE_SOURCES)),
       changeFrequency: "monthly" as const,
-      priority: s.intent === "emergency" ? 0.92 : 0.88,
+      priority: servicePriority(s.slug, s.intent),
+    })),
+    ...CEILING_CITIES.map((c) => ({
+      url: sitemapUrl(`/service-areas/${c.slug}/commercial-ceilings`),
+      lastModified: revised(...CEILING_CITY_SOURCES),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
     })),
     ...BLOG_POSTS.map((p) => ({
       url: sitemapUrl(`/blog/${p.slug}`),
@@ -165,5 +187,12 @@ export function buildSitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.1,
     })),
+    // Former /services/acoustical-ceilings/ URL, now a meta-refresh stub to /services/commercial-ceilings/.
+    {
+      url: sitemapUrl("/services/acoustical-ceilings"),
+      lastModified: revised("public/services/acoustical-ceilings/index.html"),
+      changeFrequency: "yearly" as const,
+      priority: 0.1,
+    },
   ];
 }

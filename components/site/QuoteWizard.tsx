@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/Button";
 
 type ServiceKey =
   | "drywall-repair" | "residential-drywall" | "commercial-drywall" | "retail-restaurant-buildouts"
-  | "level-5-smooth-finish" | "metal-stud-framing" | "water-damage-drywall-repair" | "acoustical-ceilings" | "new-construction-drywall";
+  | "level-5-smooth-finish" | "metal-stud-framing" | "water-damage-drywall-repair" | "commercial-ceilings" | "new-construction-drywall";
 
 type PropertyKey = "property-home" | "property-business" | "property-vehicle" | "property-other";
 
@@ -29,7 +29,7 @@ const SERVICES: { key: ServiceKey; label: string; sub: string; img: string }[] =
   { key: "level-5-smooth-finish",    label: "Level 5 / smooth",    sub: "Skim coat & smooth walls", img: "smart-locks" },
   { key: "metal-stud-framing", label: "Metal framing",       sub: "Partitions & soffits", img: "access-control" },
   { key: "water-damage-drywall-repair",     label: "Water damage",        sub: "Flood cut & rebuild", img: "automotive" },
-  { key: "acoustical-ceilings",          label: "Ceilings",            sub: "Grid & gypsum ceilings", img: "safes" },
+  { key: "commercial-ceilings",          label: "Commercial ceilings", sub: "Drop ceilings & ACT", img: "safes" },
   { key: "new-construction-drywall",          label: "New construction",    sub: "Hang, tape, finish", img: "rekey" },
 ];
 

@@ -20,7 +20,11 @@ const ICONS: Record<string, string> = {
   "metal-stud-framing": "🧱",
   "water-damage-drywall-repair": "💧",
   "texture-matching": "🎨",
-  "acoustical-ceilings": "🔲",
+  "commercial-ceilings": "🔲",
+  "drop-ceiling-installation": "🔲",
+  "suspended-ceiling-grid": "▦",
+  "acoustical-ceiling-tile-replacement": "▫",
+  "commercial-drywall-ceilings": "▬",
   "new-construction-drywall": "🏗️",
 };
 

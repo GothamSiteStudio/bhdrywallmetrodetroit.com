@@ -8,6 +8,8 @@ import { SERVICES } from "@/content/services";
 import { photosForService, serviceHero } from "@/lib/photos";
 import { breadcrumbJsonLd } from "@/lib/schema";
 import { metaDescription } from "@/lib/meta";
+import { CEILING_PAGES } from "@/content/ceiling-pages";
+import { CeilingArticle } from "@/components/site/CeilingArticle";
 import { ContactCTA } from "@/components/site/ContactCTA";
 import { LogoMark } from "@/components/site/Logo";
 import { ServiceMap } from "@/components/site/ServiceMap";
@@ -23,6 +25,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const s = SERVICES.find((x) => x.slug === slug);
   if (!s) return {};
+  const ceiling = CEILING_PAGES[slug];
+  if (ceiling) {
+    return {
+      title: { absolute: ceiling.title },
+      description: ceiling.description,
+      alternates: { canonical: `/services/${s.slug}` },
+    };
+  }
   // Every query with volume on this property carries a geo modifier, and the pages that
   // win them are the service-area ones, titled "Drywall Repair in <City>, MI". Service
   // page titles carried no geography, so the topically-exact page never competed: all
@@ -40,7 +50,30 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const s = SERVICES.find((x) => x.slug === slug);
   if (!s) return notFound();
+  const ceiling = CEILING_PAGES[slug];
   const hero = serviceHero(s.slug);
+  if (ceiling) {
+    return (
+      <CeilingArticle
+        h1={ceiling.h1}
+        intro={ceiling.intro}
+        body={ceiling.body}
+        faqs={ceiling.faqs}
+        serviceName={ceiling.h1}
+        serviceDescription={ceiling.description}
+        serviceUrl={`${BIZ.url}/services/${s.slug}/`}
+        hero={hero}
+        showCityLinks={ceiling.showCityLinks}
+        map={{ lat: BIZ.metroMap.lat, lng: BIZ.metroMap.lng, zoom: BIZ.metroMap.zoom, title: "Commercial ceilings across Metro Detroit" }}
+        crumbs={[
+          { name: "Home", url: `${BIZ.url}/` },
+          { name: "Services", url: `${BIZ.url}/services/` },
+          { name: s.name, url: `${BIZ.url}/services/${s.slug}/` },
+        ]}
+        related={ceiling.related}
+      />
+    );
+  }
   const Icon = s.icon;
   const allShots = photosForService(s.slug).filter((p) => p.kind === "work").slice(0, 8);
 
@@ -220,6 +253,15 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <p>
             {s.description} Every {s.shortName.toLowerCase()} job is handled by {BIZ.name}: background-checked finishers and hangers with stocked trucks. When you call or text, you talk directly with our team, not a remote call center.
           </p>
+          {s.crossLink && (
+            <p>
+              {s.crossLink.lead}{" "}
+              <Link href={s.crossLink.href} className="text-brass-300 underline-offset-2 hover:underline">
+                {s.crossLink.anchor}
+              </Link>{" "}
+              {s.crossLink.tail}
+            </p>
+          )}
           <p>
             We serve all of Metro Detroit for {s.shortName.toLowerCase()} — Detroit, Dearborn, Warren, Sterling Heights, Troy, Livonia, Royal Oak, Farmington Hills, Pontiac, Southfield, Westland, Taylor, and every city in our{" "}
             <a href="/service-areas/" className="text-brass-300 underline-offset-2 hover:underline">coverage map</a>. Walkthroughs are scheduled; same-day repair when crews are available.
